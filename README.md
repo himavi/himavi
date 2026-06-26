@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hey there! 👋
 
-<!--
-**himavi/himavi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Himanshu, a Computer Science graduate from India.
 
-Here are some ideas to get you started:
+I enjoy building software, experimenting with AI, and turning random ideas into projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Most of what I know comes from building, breaking, and building again.
+
+Currently exploring AI, backend development, and game development.
+
+Outside of coding, you'll probably find me gaming.
+
+### Fun Facts
+
+- 🎮 I enjoy strategy and survival games.
+- 🤖 AI fascinates me.
+- 🌏 I'd love to work internationally one day.
+- ☕ I want to love coffee.
